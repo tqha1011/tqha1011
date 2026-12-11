@@ -63,7 +63,7 @@
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/quang-h%E1%BA%A1-b6627a376/) · [Facebook](https://www.facebook.com/ha.tran.quang.710185)
+[LinkedIn](https://www.linkedin.com/in/tqha1011/) · [Facebook](https://www.facebook.com/ha.tran.quang.710185)
 
 <div align="center">
 
